@@ -33,3 +33,19 @@ def ocultar_palabra(palabra, usadas):
         else:
             visible.append("_")
     return " ".join(visible)
+
+
+def gano(palabra, usadas):
+    """True si todas las letras de la palabra ya fueron adivinadas."""
+    for letra in palabra:
+        if letra not in usadas:
+            return False
+    return True
+
+
+def letra_para_pista(palabra, usadas):
+    """Devuelve la primera letra de la palabra que aún no se ha descubierto."""
+    for letra in palabra:
+        if letra not in usadas:
+            return letra
+    return None

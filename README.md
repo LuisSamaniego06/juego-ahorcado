@@ -55,3 +55,8 @@ Pendiente de mejora: categorías, niveles de dificultad y guardar el marcador.
 ## Estilo del código
 
 Se usa como guía PEP 8 (https://peps.python.org/pep-0008/). La propia guía admite excepciones cuando seguirla reduce la legibilidad. PEP 8 recomienda comentarios en inglés si el código puede ser leído por personas que no hablan español; aquí van en español porque el público es el curso.
+
+## Videos
+
+- [Video 1](https://drive.google.com/file/d/1Ms7UOjmlUWp1NbRlOH6E0QJo_TthuL8K/view?usp=sharing)
+- [Video 2](https://drive.google.com/file/d/1-fWsw_GIYK_0GbX2itYUB-IwxA6FinaM/view?usp=sharing)
